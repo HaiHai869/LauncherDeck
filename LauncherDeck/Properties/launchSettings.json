@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "LauncherDeck (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "LauncherDeck (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
