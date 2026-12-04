@@ -11,8 +11,9 @@
                 <!-- Other merged dictionaries here -->
             </ResourceDictionary.MergedDictionaries>
             <!---UI colors -->
+            <SolidColorBrush x:Key="Surface" Color="#66151F38"/>
+            <SolidColorBrush x:Key="GlassBorder" Color="#33FFFFFF"/>
             <SolidColorBrush x:Key="AppBackground" Color="#080F24"/>
-            <SolidColorBrush x:Key="Surface" Color="#151F38"/>
             <SolidColorBrush x:Key="Accent" Color="#4285F4"/>
             <SolidColorBrush x:Key="BorderColor" Color="#293B5C"/>
             <SolidColorBrush x:Key="TextPrimary" Color="#F5F7FF"/>
