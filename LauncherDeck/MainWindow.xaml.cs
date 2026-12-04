@@ -15,6 +15,7 @@ namespace LauncherDeck
         public MainWindow()
         {
             InitializeComponent();
+            AppWindow.Resize(new Windows.Graphics.SizeInt32(900, 700));
 
             ExtendsContentIntoTitleBar = true;
             SetTitleBar(AppTitleBar);
