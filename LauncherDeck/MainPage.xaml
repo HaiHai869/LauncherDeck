@@ -19,8 +19,8 @@
         <StackPanel Grid.Row="0" Margin="24,0" Orientation="Horizontal" Spacing="16">
             <Border VerticalAlignment="Center" Width="80" Height="80" Background="{StaticResource Accent}"/>
             <StackPanel VerticalAlignment="Center" Orientation="Vertical" Spacing="1">
-                <TextBlock VerticalAlignment="Center" FontSize="24" FontWeight="SemiBold" Text="GG" Foreground="{StaticResource TextPrimary}"/>
-                <TextBlock VerticalAlignment="Center" Text="BB" Foreground="{StaticResource TextSecondary}"/>
+                <TextBlock VerticalAlignment="Center" FontSize="24" FontWeight="SemiBold" Text="Launcher Desktop" Foreground="{StaticResource TextPrimary}"/>
+                <TextBlock VerticalAlignment="Center" Text="Your Links. One Click." Foreground="{StaticResource TextSecondary}"/>
             </StackPanel>
         </StackPanel>
 
@@ -29,7 +29,7 @@
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="Auto"/>
             </Grid.ColumnDefinitions>
-            <AutoSuggestBox VerticalAlignment="Center" Grid.Column="0" PlaceholderText="Search" Height="44" CornerRadius="22"/>
+            <AutoSuggestBox Background="{StaticResource AppBackground}" VerticalAlignment="Center" Grid.Column="0" PlaceholderText="Search" Height="44" CornerRadius="22"/>
             <Button Background="{StaticResource Accent}" VerticalAlignment="Center" Grid.Column="1" Content="+"/>
         </Grid>
 
