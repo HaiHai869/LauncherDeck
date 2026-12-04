@@ -5,6 +5,7 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="using:LauncherDeck"
+    xmlns:models="using:LauncherDeck.Models"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d">
 
@@ -45,7 +46,7 @@
         </Grid>
 
         <!-- Shortcuts -->
-        <GridView Grid.Row="2" Margin="16,8,16,0">
+        <GridView Grid.Row="2" Margin="16,8,16,0" ItemsSource="{x:Bind Shortcuts}">
             <GridView.Resources>
                 <SolidColorBrush x:Key="ButtonBackgroundPointerOver" Color="#884285F4"/>
                 <SolidColorBrush x:Key="ButtonBorderBrushPointerOver" Color="#4285F4"/>
@@ -56,6 +57,19 @@
                     <ItemsWrapGrid Orientation="Horizontal" MaximumRowsOrColumns="5"/>
                 </ItemsPanelTemplate>
             </GridView.ItemsPanel>
+
+            <GridView.ItemTemplate>
+                <DataTemplate x:DataType="models:Shortcut">
+                    <Button  Width="112" Height="112" CornerRadius="18"
+                      Background="{StaticResource Surface}"
+                      BorderBrush="{StaticResource GlassBorder}">
+                        <StackPanel Spacing="8">
+                            <Image Source="{x:Bind Icon}" Width="60" Height="60"/>
+                            <TextBlock Text="{x:Bind Name}" HorizontalAlignment="Center"/>
+                        </StackPanel>  
+                    </Button>
+                </DataTemplate>
+            </GridView.ItemTemplate>
 
             <GridView.ItemContainerStyle>
                 <Style TargetType="GridViewItem" BasedOn="{StaticResource DefaultGridViewItemStyle}">
